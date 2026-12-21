@@ -1,0 +1,3 @@
+metric,nodes_compared,max_absolute_difference,matches_within_1e-5
+Degree,182,0.0,182
+betweenesscentrality,182,3.333334461785853e-07,182

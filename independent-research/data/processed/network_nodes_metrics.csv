@@ -1,0 +1,183 @@
+Id,Label,Arabic Name,Gender,Ethnicity,Named,Tribal Affiliation,Notes,degree_recomputed,betweenness_recomputed_raw,component_rank_by_size,largest_component_community
+1,Sister-in-law of Bou-Diaf,Unknown,Woman,Algerian,Referenced,Unknown,Unknown,2,41.5,1,3.0
+2,Hassouna ben Bou-Henak,Unknown,Man,Kulughlu,Named,Unknown,Unknown,1,0.0,1,3.0
+3,Daughter of the Ben Gana,Unknown,Woman,Algerian,Referenced,Ben Gana,Unknown,2,117.91666666666669,1,2.0
+4,Daughter of Ahmed-El-Kolli,Unknown,Woman,Kulughlu,Referenced,Muqrani,Unknown,3,45.0,1,6.0
+5,Nacer,Unknown,Man,Algerian,Named,Muqrani,Unknown,2,0.0,10,
+6,El-Guidoum,Unknown,Man,Algerian,Named,Daouaouida,Unknown,2,0.0,2,
+7,Ahmed-El-Kolli,أحمد باي بن علي القلي من مدينة القل,Man,Ottoman,Named,Unknown,Unknown,12,2225.8166666666666,1,4.0
+8,Bou-Henak,حسين باي بن حسن بوحنك,Man,Ottoman,Named,Unknown,Unknown,7,1013.0,1,3.0
+9,Mohammed ben Farhat,محمد بن فرحات باي,Man,Algerian,Named,Unknown,Unknown,3,12.0,2,
+10,Osman-Bey,عثمان باي بن محمد,Man,Kulughlu,Named,Unknown,Unknown,2,0.0,11,
+11,Mohammed-N'amane-Bey,محمد نعمان باي بن علي,Man,Ottoman,Named,Unknown,Unknown,0,0.0,18,
+12,Abd-Allah-Bey,عبد الله باي اسماعيل,Man,Ottoman,Named,Unknown,Unknown,1,0.0,1,3.0
+13,Mourad ben Ali Pacha El Tunisi,Unknown,Man,Kulughlu,Named,Henanecha,Unknown,2,0.0,1,5.0
+14,Omar ben Abd-el Rahman Bash-Agha,عمر باي بن عبد الرحمان,Man,Ottoman,Named,Unknown,Unknown,1,0.0,15,
+15,Wives of Kelian Hassein Bey Bou-Kemia,Unknown,Woman,Algerian,Referenced,Unknown,Unknown,1,0.0,3,
+16,Hossein Bey-Zereg-Ainou,حسين بن زرق عينو,Man,Ottoman,Named,Unknown,Unknown,5,809.0,1,3.0
+17,El-Hadj-Ahmed,أحمد باي بن محمد الشريف,Man,Kulughlu,Named,Ben Gana,Unknown,9,1017.0,1,4.0
+18,Ahmed ben Nacer,Unknown,Man,Algerian,Named,Henanecha,Unknown,1,0.0,4,
+19,Soultan ben Menasser,Unknown,Man,Algerian,Named,Henanecha,Unknown,1,0.0,1,5.0
+20,Mahmoud ben Hassein Bey,Unknown,Man,Unknown,Named,Unknown,Unknown,3,0.0,8,
+21,Achour,Unknown,Man,Algerian,Named,Unknown,Unknown,1,0.0,16,
+22,Younes,Unknown,Man,Tunisian,Named,Unknown,Unknown,2,0.0,1,5.0
+23,Ali-Pacha El Tunisi,Unknown,Man,Ottoman,Named,Unknown,Unknown,7,569.0,1,5.0
+24,Deikra bint al-hadj ibn Bou-Zeyyid al Muqrani,Unknown,Woman,Algerian,Named,Muqrani,Unknown,5,171.58333333333331,1,6.0
+25,Son1 of Salah Bey,Unknown,Man,Ottoman-European,Referenced,Unknown,Unknown,1,0.0,1,1.0
+26,Ali ben Moustafa-Engliz-Bey,Unknown,Man,Kulughlu,Referenced,Unknown,Unknown,2,0.0,1,7.0
+27,Aziza-Bey,Unknown,Woman,Algerian,Named,Unknown,Unknown,4,49.0,2,
+28,Female cousin of Keliane Hassein-Bey Bou Kemia,Unknown,Woman,Algerian,Referenced,Unknown,Unknown,1,0.0,3,
+29,Ahmed-Bey le Mamlouk,أحمد باي بن عبد الله المملوك,Man,European,Named,Unknown,Unknown,1,0.0,1,4.0
+30,Ali Ben Youssef Bey ,Unknown,Man,Ottoman,Named,Unknown,Unknown,0,0.0,19,
+31,Hamouda-Bey,حمودة باي,Man,Ottoman,Named,Unknown,Unknown,2,0.0,12,
+32,Salah Bey,صالح بن مصطفى باي,Man,Ottoman,Named,Unknown,Unknown,23,2033.0,1,1.0
+33,Ahmed ben Sakheri,Unknown,Man,Algerian,Named,Daouaouida,Unknown,5,76.5,2,
+34,Tourkia,Unknown,Woman,Kulughlu,Named,Unknown,Unknown,3,2.0,9,
+35,Son of Redjeb,Unknown,Man,Ottoman-European,Referenced,Daouaouida,Unknown,3,6.5,2,
+36,Ahmed-Bey ben Farhat, أحمد بن فرحات باي,Man,Kulughlu,Named,Unknown,Unknown,1,0.0,2,
+37,Oum-Hani,Unknown,Woman,Ottoman-European,Named,Unknown,Unknown,6,138.5,2,
+38,Ali-Khodja-Bey,علي خوجة باي,Man,Ottoman,Named,Unknown,Unknown,1,0.0,2,
+39,Abd-Er-Rahmane ben Ferhat-Bey,عبد الرحمان بن فرحات باي,Man,Ottoman,Named,Unknown,Unknown,1,0.0,2,
+40,Ali ben Hamouda-Bey,علي بن حمودة باي,Man,Kulughlu,Named,Unknown,Unknown,2,0.0,12,
+41,Moustafa,Unknown,Man,Ottoman,Named,Unknown,Unknown,2,4.0,5,
+42,Ismail ben Ibrahim Bey Ben Ali El-Critli,Unknown,Man,Kulughlu,Named,Unknown,Unknown,2,0.0,5,
+43,Daughter of Bou-Henak,Unknown,Woman,Kulughlu,Referenced,Unknown,Unknown,3,15.0,1,3.0
+44,El-Hadj,Unknown,Man,Algerian,Referenced,Muqrani,Unknown,1,0.0,9,
+45,Hussein-Chaouch Bey,حيسين شاوش,Man,Unknown,Named,Unknown,Unknown,0,0.0,20,
+46,Mourad,مراد باي,Man,Ottoman,Named,Unknown,Unknown,2,0.0,2,
+47,Hossein Denguezli Bey,حسين دنجزلي باي,Man,Ottoman,Named,Unknown,Unknown,0,0.0,21,
+48,Ahmed-Chaouch,أحمد شاوش القبايلي,Man,Ottoman,Named,Unknown,Unknown,0,0.0,22,
+49,Hassein Bey Ben Salah Bey,حسين باي بن صالح,Man,Ottoman,Named,Unknown,Unknown,2,0.0,1,1.0
+50,Redjeb-Bey,رجب بن فرحات باي,Man,Ottoman,Named,Unknown,Unknown,5,144.0,2,
+51,Ferhat Bey,فرحات باي,Man,Ottoman,Named,Unknown,Unknown,9,119.0,2,
+52,Daughter of Soultan ben Menasser,Unknown,Woman,Algerian,Referenced,Henanecha,Unknown,3,85.0,1,5.0
+53,Hassen ben Bou-Henak,Unknown,Man,Kulughlu,Named,Unknown,Unknown,2,427.5,1,3.0
+54,Ali,Unknown,Man,Ottoman,Named,Unknown,Unknown,1,0.0,3,
+55,Wife2 of Salah Bey,Unknown,Woman,Algerian,Referenced,Unknown,Unknown,1,0.0,1,1.0
+56,Bou-Remane,Unknown,Man,Algerian,Named,Unknown,Unknown,1,0.0,4,
+57,Farhate,Unknown,Man,Algerian,Named,Unknown,Unknown,2,85.0,1,2.0
+58,Daughter of Brahim ben Bou-Aziz,Unknown,Woman,Algerian,Referenced,Henanecha,Unknown,3,168.0,1,8.0
+59,Wife1 of Salah Bey,Unknown,Woman,Algerian,Referenced,Unknown,Unknown,1,0.0,1,1.0
+60,Wife of Mohammed-El-Kebir,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,11,
+61,Mohammed,Unknown,Man,Kulughlu,Named,Unknown,Unknown,0,0.0,23,
+62,Bou-Diaf,Unknown,Man,Algerian,Named,Unknown,Unknown,2,0.0,1,3.0
+63,Moustafa-El-Ouznadji,مصطفى الوزناجي,Man,Algerian,Named,Unknown,Unknown,1,0.0,6,
+64,Ahmed-Tobbal, أحمد طوبال باي,Man,Ottoman,Named,Unknown,Unknown,0,0.0,24,
+65,Hassen,Unknown,Man,Ottoman,Named,Unknown,Unknown,0,0.0,25,
+66,Ali ben Salah Bey,علي بن صالح باي,Man,Kulughlu,Named,Unknown,Unknown,2,0.0,9,
+67,Mohammed-Manamanni, محمد محمدي باي بن خان,Man,Ottoman,Named,Unknown,Unknown,0,0.0,26,
+68,Mohammed bey El-Mili Ben Daoud,محمد باي بن داود الميلي بوشطابي,Man,Ottoman,Named,Unknown,Unknown,0,0.0,27,
+69,Chabane-Bey,شعبان باي,Man,Ottoman,Named,Unknown,Unknown,1,0.0,7,
+70,Mohammed-Tchaker-Bey,محمد شاكر باي,Man,Ottoman,Named,Unknown,Unknown,4,5.0,7,
+71,Farhate ben Ahmed ben Sakheri,Unknown,Man,Algerian,Named,Daouaouida,Unknown,2,0.0,2,
+72,Ali-Bitchenin,Unknown,Man,Algerian,Named,Unknown,Unknown,1,0.0,2,
+73,Wife3 of Salah Bey,Unknown,Woman,Algerian,Referenced,Unknown,Unknown,1,0.0,1,1.0
+74,Euldjia bint Bou Aziz ben Nacer,Unknown,Woman,Algerian,Named,Henanecha,Unknown,2,0.0,4,
+75,Mohammed Bou-Gouffa,Unknown,Man,Algerian,Named,Daouaouida,Unknown,1,0.0,4,
+76,Mebarka,Unknown,Woman,Algerian,Named,Ben Gana,Unknown,6,416.89999999999964,1,2.0
+77,Daughter of Salah Bey,Unknown,Woman,Kulughlu,Referenced,Unknown,Unknown,2,168.0,1,1.0
+78,El-Yezid,Unknown,Man,Moroccan,Named,Unknown,Unknown,2,85.0,1,1.0
+79,Wife of al-hadj ibn Bou-Zeyyid al Muqrani,Unknown,Woman,Algerian,Inference,Muqrani,Unknown,2,0.0,1,6.0
+80,Ibrahim bey El Euldj,إبراهيم العلج باي,Man,European,Named,Unknown,Unknown,1,0.0,17,
+81,Abd-el-Rahman Dali Bey,عبد الرحمان دالي باي,Man,Ottoman,Named,Unknown,Unknown,1,0.0,15,
+82,Ibrahim-Bou-Seba,براهم باي بو اصبع,Man,Ottoman,Named,Unknown,Unknown,1,0.0,13,
+83,Moustafa-Engliz-Bey,الحاج مصطفى,Man,Ottoman,Named,Unknown,Unknown,3,168.0,1,7.0
+84,Ibrahim Bey Ben Ali El-Critli,إبراهيم باي القرتلي,Man,Ottoman,Named,Unknown,Unknown,4,8.0,5,
+85,Braham-Bey-El-Rarbi,إبراهيم خوجة باي الغربي,Man,Ottoman,Named,Unknown,Unknown,0,0.0,28,
+86,Kara-Moustafa,قارة مصطفى باي,Man,Ottoman,Named,Unknown,Unknown,0,0.0,29,
+87,Safia,Unknown,Woman,European,Named,Unknown,Unknown,2,0.0,2,
+88,Kheir-Ed-Dine-Bey,خير الدين باي,Man,Unknown,Named,Unknown,Unknown,2,22.0,2,
+89,Amokrane,Unknown,Man,Algerian,Named,Muqrani,Unknown,2,0.0,10,
+90,Daughter of Bou-Aziz,Unknown,Woman,Algerian,Referenced,Henanecha,Unknown,2,5.0,4,
+91,Hassein-Bey,Unknown,Man,Unknown,Named,Unknown,Unknown,3,0.0,8,
+92,Sheikh des Ourzifa,Unknown,Man,Algerian,Named,Unknown,Unknown,1,0.0,16,
+93,Keliane Hassein-Bey Bou Kemia,عليان باي بوخيمة,Man,Ottoman,Named,Unknown,Unknown,4,12.0,3,
+94,Bouzid,Unknown,Man,Ottoman,Named,Unknown,Unknown,2,0.0,14,
+95,Sheikh El-Arab Ali-Bou-Akkaz,Unknown,Man,Algerian,Named,Daouaouida,Unknown,1,0.0,1,2.0
+96,Brahim ben Bou-Aziz,Unknown,Man,Algerian,Named,Henanecha,Unknown,2,0.0,1,8.0
+97,Mohammed-El-Kebir,Unknown,Man,Ottoman,Named,Unknown,Unknown,2,0.0,11,
+98,Tatar Mohammed,Unknown,Man,Unknown,Named,Unknown,Unknown,1,0.0,7,
+99,Bou-Aziz,Unknown,Man,Algerian,Named,Henanecha,Unknown,5,13.0,4,
+100,Sultan de Maroc,Unknown,Man,Moroccan,Referenced,Unknown,Unknown,1,0.0,1,1.0
+101,Baba-Hassan,Unknown,Man,Unknown,Named,Unknown,Unknown,1,0.0,5,
+102,Ben-Kara-Ali,Unknown,Man,Ottoman,Named,Unknown,Unknown,1,0.0,5,
+103,Constantinian Woman,Unknown,Woman,Algerian,Referenced,Unknown,Unknown,2,0.0,1,1.0
+104,Hamoud,Unknown,Man,Kulughlu,Named,Unknown,Unknown,1,0.0,1,1.0
+105,Fatima,Unknown,Woman,Algerian,Named,Unknown,Unknown,4,5.0,6,
+106,Wife1 of Ferhat Ben Mourad,Unknown,Woman,Ottoman,Inference,Unknown,Unknown,2,0.0,2,
+107,Wife2 of Ferhat Ben Mourad,Unknown,Woman,Ottoman,Inference,Unknown,Unknown,2,0.0,2,
+108,Daughter of Si Sadira,Unknown,Woman,Algerian,Referenced,Unknown,Unknown,3,8.0,3,
+109,Si Sadira,Unknown,Man,Algerian,Named,Awlâd Balqâsam,Unknown,2,0.0,3,
+110,Daughter of Bou-Diaf,Unknown,Woman,Algerian,Referenced,Awlâd Balqâsam,Unknown,3,124.5,1,3.0
+111,Wife of Gana Ben Gana,Unknown,Woman,Algerian,Inference,Ben Gana,Unknown,3,3.0,1,2.0
+112,Redjradja,Unknown,Woman,Algerian,Named,Ouled-Haddad,Unknown,4,22.5,2,
+113,Mohamed ben Ahmed ben Sakheri,Unknown,Man,Algerian,Named,Daouaouida,Unknown,2,0.0,2,
+114,Fatma El Belilia bint Redjradja,Unknown,Woman,Algerian,Named,Daouaouida,Unknown,1,0.0,2,
+115,Deikha,Unknown,Woman,Kulughlu,Named,Unknown,Unknown,4,85.5,1,3.0
+116,Wife of Moustafa-Engliz-Bey,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,1,7.0
+117,Wife of Bou-Diaf,Unknown,Woman,Algerian,Inference,Unknown,Unknown,3,1.5,1,3.0
+118,Sheikh El-Arab Debbah,Unknown,Man,Algerian,Named,Unknown,Unknown,2,0.0,6,
+119,Mohammed Bey El-Tunisi,Unknown,Man,Tunisian,Named,Unknown,Unknown,2,0.0,1,5.0
+120,Rokeia,Unknown,Woman,Algerian,Named,Unknown,Unknown,2,0.0,1,4.0
+121,Mourad Bey El Tunisi,Unknown,Man,Tunisian,Named,Unknown,Unknown,2,0.0,1,5.0
+122,Gana Ben Gana,Unknown,Man,Algerian,Named,Ben Gana,Unknown,6,335.09999999999997,1,2.0
+123,Mohammed ben Hassein-Bey,Unknown,Man,Unknown,Named,Unknown,Unknown,3,0.0,8,
+124,Mahmoud ben Mohammed-Tchaker-Bey,Unknown,Man,Kulughlu,Named,Unknown,Unknown,2,0.0,7,
+125,Ahmed-ben-Ramdan,Unknown,Man,Algerian,Named,Unknown,Unknown,1,0.0,2,
+126,Mohammed Cherif,Unknown,Man,Ottoman,Named,Unknown,Unknown,7,1066.0,1,4.0
+127,Ali-Bey ben Bouzid,Unknown,Man,Algerian,Named,Unknown,Unknown,2,0.0,14,
+128,Wife of Amokrane,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,10,
+129,Wife of Hassein-Bey,Unknown,Woman,Unknown,Inference,Unknown,Unknown,3,0.0,8,
+130,Wife of Ali-Pacha El Tunisi,Unknown,Woman,Tunisian,Inference,Unknown,Unknown,2,0.0,1,5.0
+131,Wife of Hamouda-Bey,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,12,
+132,Wife of Ibrahim Bey Ben Ali El-Critli,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,5,
+133,Wife of Bouzid,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,14,
+134,Turkish Wife of Ahmed-El-Kolli,Unknown,Woman,Ottoman,Inference,Unknown,Unknown,5,1.0,1,4.0
+135,Wife of Mohammed-Tchaker-Bey,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,7,
+136,Wife of Ali ben Salah Bey,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,9,
+137,Wife of Mourad,Unknown,Woman,Ottoman,Inference,Unknown,Unknown,2,0.0,2,
+138,Wife of Sheikh Al-Arab Debbah,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,6,
+139,Wife of Si Sadira,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,3,
+140,Wife of Brahim ben Bou-Aziz,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,1,8.0
+141,Wife of Bou-Aziz,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,4,
+142,Hassan Basha,Unknown,Man,Kulughlu,Named,Unknown,Unknown,1,0.0,2,
+143,El Euldj Ali Pasha,Unknown,Man,European,Named,Unknown,Unknown,1,0.0,17,
+144,al-hadj ibn Bou-Zeyyid al Muqrani,Unknown,Man,Algerian,Named,Unknown,Unknown,2,0.0,1,6.0
+145,Daughter2 of Salah Bey,Unknown,Woman,Ottoman-European,Referenced,Unknown,Unknown,2,85.0,1,1.0
+146,Ahmed Zouaoui Ben Djelloul,Unknown,Man,Algerian,Named,Unknown,Unknown,1,0.0,1,1.0
+147,Aisha bint Hossein Bey Zereg Ainou,Unknown,Woman,Kulughlu,Named,Unknown,Unknown,2,0.0,1,3.0
+148,Sheikh Farhate ben Said,Unknown,Man,Algerian,Named,Bu' Akkaz Family,Unknown,1,0.0,13,
+149,Daughter of Sheikh Farhate ben Said,Unknown,Woman,Algerian,Referenced,Bu' Akkaz Family,Unknown,2,1.0,13,
+150,Son1 of Ahmed-El-Kolli,Unknown,Man,Ottoman,Referenced,Unknown,Unknown,3,0.0,1,4.0
+151,Son2 of Ahmed-El-Kolli,Unknown,Man,Ottoman,Referenced,Unknown,Unknown,3,0.0,1,4.0
+152,Son3 of Ahmed-El-Kolli,Unknown,Man,Ottoman,Referenced,Unknown,Unknown,3,0.0,1,4.0
+153,Si Brahim Ben Djellab de Touggourt,Unknown,Man,Algerian,Named,Ben Djellab,Unknown,1,0.0,6,
+154,Mohammed ben Salah Bey,Unknown,Man,Kulughlu,Named,Unknown,Unknown,2,249.0,1,7.0
+155,Son2 of Salah Bey,Unknown,Man,Ottoman-European,Referenced,Unknown,Unknown,1,0.0,1,1.0
+156,Son3 of Salah Bey,Unknown,Man,Ottoman-European,Referenced,Unknown,Unknown,1,0.0,1,1.0
+157,Daughter3 of Salah Bey,Unknown,Woman,Ottoman-European,Referenced,Unknown,Unknown,1,0.0,1,1.0
+158,Daughter4 of Salah Bey,Unknown,Woman,Ottoman-European,Referenced,Unknown,Unknown,1,0.0,1,1.0
+159,Daughter5 of Salah Bey,Unknown,Woman,Ottoman-European,Referenced,Unknown,Unknown,1,0.0,1,1.0
+160,Daughter6 of Salah Bey,Unknown,Woman,Ottoman-European,Referenced,Unknown,Unknown,1,0.0,1,1.0
+161,Daughter7 of Salah Bey,Unknown,Woman,Ottoman-European,Referenced,Unknown,Unknown,1,0.0,1,1.0
+162,Daughter8 of Salah Bey,Unknown,Woman,Ottoman-European,Referenced,Unknown,Unknown,1,0.0,1,1.0
+163,Daughter9 of Salah Bey,Unknown,Woman,Ottoman-European,Referenced,Unknown,Unknown,1,0.0,1,1.0
+164,Daughter of Bou Mezrag,Unknown,Woman,Algerian,Referenced,Unknown,Unknown,3,168.0,1,9.0
+165,Bou Mezrag,Unknown,Man,Unknown,Named,Unknown,Former bey of Tittery,2,0.0,1,9.0
+166,Wife of Bou Mezrag,Unknown,Woman,Unknown,Inference,Unknown,Unknown,2,0.0,1,9.0
+167,Ashush,Unknown,Woman,Algerian,Named,Muqrani,Unknown,3,168.0,1,10.0
+168,Hadj Abdelsalam-el-Muqrani,Unknown,Man,Algerian,Named,Muqrani,Unknown,2,0.0,1,10.0
+169,Wife of Hadj Abdelsalam-el-Muqrani,Unknown,Woman,Algerian,Inference,Unknown,Unknown,2,0.0,1,10.0
+170,Metmacera,Unknown,Woman,Algerian,Named,Ben Gana,Unknown,1,0.0,1,4.0
+171,Djemia,Unknown,Woman,Algerian,Named,Beni Khudja,Unknown,3,169.0,1,11.0
+172,Babah,Unknown,Man,Algerian,Named,Unknown,Unknown,1,0.0,1,11.0
+173,Khadudja,Unknown,Woman,Algerian,Named,Beni Khudja,Unknown,1,0.0,1,11.0
+174,El-Hanashia,Unknown,Woman,Unknown,Named,Unknown,Unknown,2,0.0,1,4.0
+175,Mohammed ben Hadj Ahmed Bey,Unknown,Man,Algerian,Named,Unknown,Unknown,2,0.0,1,4.0
+176,El Hadj Gana,Unknown,Man,Algerian,Named,Ben Gana,Unknown,3,1.866666666666667,1,2.0
+177,Mohammed Ben Gana,Unknown,Man,Algerian,Named,Ben Gana,Unknown,2,85.0,1,2.0
+178,Slimane ben Mohammed Ben Gana,Unknown,Man,Algerian,Named,Ben Gana,Unknown,3,168.0,1,2.0
+179,Wife of Mohammed Ben Gana,Unknown,Woman,Algerian,Inference,Ben Gana,Unknown,1,0.0,1,2.0
+180,Wife of Slimane Ben Gana,Unknown,Woman,Algerian,Inference,Ben Gana,Unknown,2,0.0,1,2.0
+181,Daughter2 of Gana Ben Gana,Unknown,Woman,Algerian,Referenced,Ben Gana,Unknown,4,240.31666666666672,1,2.0
+182,Ottoman Officer-Khaznadji,Unknown,Man,Ottoman,Referenced,Unknown,Unknown,1,0.0,1,2.0

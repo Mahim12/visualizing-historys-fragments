@@ -1,0 +1,11 @@
+governor_name,network_id,network_label,network_gender,network_evidence_status,network_degree,network_betweenness_raw,match_rule
+Ferhat Bey,51,Ferhat Bey,Man,Named,9,119.0,normalized exact string
+Abd-el-Rahman Dali Bey,81,Abd-el-Rahman Dali Bey,Man,Named,1,0.0,normalized exact string
+Ibrahim bey El Euldj,80,Ibrahim bey El Euldj,Man,Named,1,0.0,normalized exact string
+Hamouda bey,31,Hamouda-Bey,Man,Named,2,0.0,normalized exact string
+Hussein-Chaouch Bey,45,Hussein-Chaouch Bey,Man,Named,0,0.0,normalized exact string
+Salah Bey,32,Salah Bey,Man,Named,23,2033.0,normalized exact string
+Ali Ben Youssef Bey,30,Ali Ben Youssef Bey ,Man,Named,0,0.0,normalized exact string
+Ahmed Tobbal,64,Ahmed-Tobbal,Man,Named,0,0.0,normalized exact string
+Mohammed bey El-Mili Ben Daoud,68,Mohammed bey El-Mili Ben Daoud,Man,Named,0,0.0,normalized exact string
+Ibrahim Bey Ben Ali El-Critli,84,Ibrahim Bey Ben Ali El-Critli,Man,Named,4,8.0,normalized exact string

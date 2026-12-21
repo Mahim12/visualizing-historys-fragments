@@ -1,0 +1,17 @@
+category,Label,edges,edges_with_women
+friendship,friend of,3,0
+kinship / marriage,adopted son of,1,0
+kinship / marriage,brother of,10,2
+kinship / marriage,cousin of,2,1
+kinship / marriage,daughter of,48,48
+kinship / marriage,descendant of,1,0
+kinship / marriage,engaged to but never wife of,1,1
+kinship / marriage,grandson of,2,0
+kinship / marriage,nephew of,3,0
+kinship / marriage,relative of,1,0
+kinship / marriage,sister of,3,3
+kinship / marriage,son of,66,27
+kinship / marriage,son-in-law of,1,1
+kinship / marriage,wife of,57,57
+patronage / alliance,allies with,1,0
+patronage / alliance,client of,8,2

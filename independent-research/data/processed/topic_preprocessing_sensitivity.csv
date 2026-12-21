@@ -1,0 +1,15 @@
+model,topic_id,top_terms
+7 topics; no supplied stop list,0,les des dans par qui une son ses pour que fut sur
+7 topics; no supplied stop list,1,les des salah dans par etait une avait son constantine mais sur
+7 topics; no supplied stop list,2,les que des ses son dans lui pour qui avait sur plus
+7 topics; no supplied stop list,3,les des ben ahmed hadj avec une qui sur dans son pour
+7 topics; no supplied stop list,4,les que son des lui qui dans pour ses quil plus par
+7 topics; no supplied stop list,5,les des ben pour qui que par une ses dans son qacentina
+7 topics; no supplied stop list,6,les des son pour que lui qui fut ses dans une sur
+7 topics; supplied French stop list,0,ben fut ahmed pacha ali bach mohammed caid qacentina mamelouk dey bou
+7 topics; supplied French stop list,1,ben caid quil mhammed bach mili bou mains fin pioche agha deira
+7 topics; supplied French stop list,2,pacha tunis agha fut troupes bach furent dalger alger bou quil eut
+7 topics; supplied French stop list,3,ben ahmed hadj ville fut francais general gana faire troupes quil cheikh
+7 topics; supplied French stop list,4,fut quil ben furent ahmed fit hadj eut ville faire oulad habitants
+7 topics; supplied French stop list,5,fut quil ben caid ali dar khalifa faire braham fils alger oulad
+7 topics; supplied French stop list,6,fut quil ben tchakeur jour faire dune dun caid mort moustafa oulad

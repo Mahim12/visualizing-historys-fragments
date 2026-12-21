@@ -1,0 +1,5 @@
+Historic_Period,governors,first_start_year,last_end_year,median_tenure_years,mean_tenure_years,minimum_tenure_years,maximum_tenure_years,fully_dated_rows
+1,8,1567,1672,13.5,13.125,6.0,25.0,0
+2,13,1672,1713,3.0,3.0512820512820515,0.3333333333333333,9.0,0
+3,6,1713,1792,16.5,13.168036529680364,0.00821917808219178,23.0,0
+4,19,1792,1837,2.0,2.4012857486181205,0.0410958904109589,11.0,1

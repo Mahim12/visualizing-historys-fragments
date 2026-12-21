@@ -1,0 +1,168 @@
+archive,relative_path,extension,bytes,sha256
+4nfsu-osfstorage-archive,Social-Network-Data/OttAlg-Edges.csv,.csv,11790,26e2abbc2e42ad34ede8ce2ba5eaf3b3957033488d547ca1d8f943f1572fa860
+4nfsu-osfstorage-archive,Social-Network-Data/OttAlg-Nodes.csv,.csv,12326,7c30f72971f5f05f5f5f04e611268a6d6bdb4c87e68c3553173ba940e9189dc7
+4nfsu-osfstorage-archive,Social-Network-Data/Ottoman_Constantine-networkStats-v2.csv,.csv,18186,56e71ad8faff241fab5c7d1f4950c9b5500dee884aaacaaf700a276769807054
+4nfsu-osfstorage-archive,Social-Network-Data/SocialNetwork-CodeBook-Edges.csv,.csv,816,d99d3308fa4aca20e9eedc10e59a0bde8b1d33e85a47d0fb02af6de37444c703
+4nfsu-osfstorage-archive,Social-Network-Data/SocialNetwork-CodeBook-Nodes.csv,.csv,2803,358b69ef72f195fa773e4631d2b6bf82706e872e7f96da82728cf9432e4d255f
+4nfsu-osfstorage-archive,Social-Network-Data/SocialNetwork-CodeBook.xlsx,.xlsx,11491,b5f2a56f24f651a23627bbb343298186bf1939bcf1b0b6db6e020a60d163e9d3
+kjg3c-osfstorage-Ottoman-Constantine-Governors-archive,Constantine_Governors-Data.xlsx,.xlsx,53441,2e71d08b0c5db52aaf4f808df92add0d3bd5400ed0dbb3e984b57207c15cd121
+kjg3c-osfstorage-Ottoman-Constantine-Governors-archive,GovData.csv,.csv,6949,1083ded12e18b900850a44d4fe9dc30499aaaebf64d58521632450afed442f84
+kjg3c-osfstorage-Ottoman-Constantine-Governors-archive,GovernorsData-CodeBook.csv,.csv,3735,90fc05179a7dc8c20b55b04b81b0f0c4a9696976d6139982f54af43dcd77e111
+kjg3c-osfstorage-Ottoman-Constantine-Governors-archive,GovernorsData-Codes.csv,.csv,1391,9528ab5dbf94463413d9a9b1d516d1edb55a620783a545056c11a5e744672083
+wrhax-osfstorage-archive,Topic-Model-Materials/fr-stop-oa.txt,.txt,3085,d90a162324352a9369ae9362146a9f8403bf6da58df09bbfd77f8f316fb776c3
+wrhax-osfstorage-archive,Topic-Model-Materials/IndexNumber-GovernorNames_list.xlsx,.xlsx,10830,2feff4e9de9b4d58be909f0f540e18affe1e08c12d37ccc163354f8cb7e01913
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-00.txt,.txt,3263,1bd10afffeb5f52327c3c6955c2a62d69d8b7da32fc25fa40cf4e7ba7830df00
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-01.txt,.txt,885,5580aac81166adde88fff0c87d0a17f08818991963433109a2b1d170fc1fb1d7
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-02.txt,.txt,4413,a3785c1efa47fcfba32cdf975d3f0dc422e16ab5c71dbe16005b76e0cf064a70
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-03.txt,.txt,1057,10023b1600208e4d347d5b52e620a7fdd93154b369c5d85dd5c658f66d5b244d
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-04.txt,.txt,11937,1d95a52ada15954ed28c3473a68f79d06bfac5fe3b3a5abe8181713b258a9632
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-05.txt,.txt,2062,d056b5e9860abe66599b64fd9a54a007dd2e72e752c58daade025c07ce166624
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-06.txt,.txt,3261,4d58ca3a500fdef3bc9c740f5baf57803135536bdafb7f845856f95b7ab75dcf
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-07.txt,.txt,1792,d27ff05394ff2ab80df635aaf94302d00301b307209e7bb504672e2e0cf342cb
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-08.txt,.txt,1463,d30731adf4aec84cb420ca04d1b8ac92b71ae3c7df6345946b502d2c36c21d41
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-09.txt,.txt,551,4a9cd02bd846d7d92c7fcd4ea9a8ef508eb7780ff47f660a5e41be454c424379
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-10.txt,.txt,1811,e1551f579300ecf01803585dba83cc5616c31c40d7866ed50bf33b087efd94dd
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-11.txt,.txt,963,1d855918ecca8816a8eb0d6c8da29740852fc790bf066bbcf61363e334e85470
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-12.txt,.txt,3277,f5045c11fd0e467d6cf29772b92c33ba192d6f7612fc3aed3cb9af8527470cf7
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-13.txt,.txt,1254,f6f128a341731b5fb0d92a74652a8ba3049d3bdedaa05740a658fd2b60238a67
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-14.txt,.txt,3521,930aef389394879ea84428a42d5756b8368988f9175c91dfadf9084f91ad6d1c
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-15.txt,.txt,37,23fd93db3f4a0e07ece002e18a02f7aca160f8d9729b2bc3fba3e1953e8ac7df
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-16.txt,.txt,93,87047dbe58974784b9d3fae8694d56fcaa839cdcc660f87a690529a7de38bd97
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-17.txt,.txt,173,2b6ecc21db9780c7d432b2033205141f7734dcef4339b128c584d53fe26c3db2
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-18.txt,.txt,85,5dc5e89c175a9297cc4e633d7adecd032e30003938baadcdbd2df0ec11f7e69b
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-19.txt,.txt,153,380cf10d9449aedacc1c3603d5afe57b9ff51b42e3bec99c1178a3f23569604d
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-20.txt,.txt,1843,f5eb49dd44357fe43d12e8a7e8a23f440475eace0775b23975f39b82a61a9747
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-21.txt,.txt,6022,1ead0b9758f19bf800a2ace77d0d0a3b60bbbcc86186e6357e58b74c6f333086
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-22.txt,.txt,4475,cd08428517f1d32100556f1ce6ed5fe89e9eb5cf2a8659e9f56680887a6ec821
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-23.txt,.txt,4372,74b5eccae95261b161183b270f4ac4ad3d90039c8d573d17dd2673583d3e4650
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-24.txt,.txt,2941,79a225743e339c1b8de746e544d4824eec3463c7750b84e8dfaba19a308f51d6
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-25.txt,.txt,24511,3a10b52b78f2a7b514b099622f229468115ee7232d94247f9b52414fcfa2a576
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-26.txt,.txt,12,aa203ac4714d2d7a02e08e4bd91f479dae62641d954c8ff8144830a8f8da2350
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-27.txt,.txt,3276,de9c16efb89313bb9a41bb50590fafbe007f5752064950be620994650fd16f76
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-28.txt,.txt,4635,c6266fe24539849bd04ea77badaf5be488a3b6408da4df549d7da9fa02d97177
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-29.txt,.txt,3474,4d5e899ba9ba23500968ede11ed85c69988ea037b2b92a3d4522097ec6b43cf0
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-30.txt,.txt,7325,cbfc9894c695c8caf442697a75c86e6590974799a4e9e09ffd1b0a88be9489a5
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-31.txt,.txt,5336,048532659208c3fc2eab4eee5bb310332f443e7310b960fe686536f11b7d03e1
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-32.txt,.txt,8280,a9b09e3a8dd14013138bdec2d5989a093092eb0c294edef53df918a3e32ad08c
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-33.txt,.txt,7689,2ffbff22fec64ac47318c45197b01e5325dfffa601c4a74a31c0b027834f4732
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-34.txt,.txt,10179,851b055a0c091cdcc025baf0167646b84f3545ae7b046175875152ed534eb53e
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-35.txt,.txt,3096,c26f4cedc0c7fb0f4561793c25fd263a3cfde1f5104225b216b32a3d6d9e2722
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-36.txt,.txt,8239,bec7a32c8bb3f95644a92b08c919af35ed987d8f9c90452ddedb323e37422d3a
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-37.txt,.txt,20519,eceebbd7b2f2a933bd4349df1dfb5559a6023960680394ae15afaa6aa68cab79
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-38.txt,.txt,1756,2d71b7196199f5bf588942a85ff835acc2b9fe73dccfc7c97fb64eb5d2bea402
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-39.txt,.txt,4295,68afb209d5695c942af25b718a3ee7d30cc1ee3aca9366b3eba5bd416fbc0eed
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-40.txt,.txt,3057,1af2bf7f9c681932111372e59e3c4cfa697c3d026126bf37166ad3d1c7b92707
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-41.txt,.txt,3237,17f8737074573d324cbd3680b18bf08e8f9975ce466a8a48d59a6cade2a0f85d
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-42.txt,.txt,10033,d5179b004a112d83457e22697f2c49cb3df7512bc59605355a91fbb777babc79
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-43.txt,.txt,11605,dbaaa59a35a010d07fbc2d2694053d93f8df0680946a0368ef7afd77e18022aa
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-44.txt,.txt,3937,81696330ad8bf55e126e030e7bcedd7fe7ffc4d2353610b82c91e981dcd8e240
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/gaid-45.txt,.txt,54574,7f46ef93aabc498b91552e21796b30e8207799bae7d93912f1b36a850d5e6552
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-00.txt,.txt,19,98ce9a17cbd77e7f5ed5004c38284d2a82aadca154a68238b677263f2bdc9e3f
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-01.txt,.txt,11,451412af3fe001af22af87369c1e255cab244e55a5b2e45bd060d80e94cab3e0
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-02.txt,.txt,24,fd7a6a1f3a346b40a57c68fd5402528b73a4094cb753d70814c42306038bb971
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-03.txt,.txt,10,831eab92f516db65158d450bbed2be079977c07ead25278aa4304703dea94bbc
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-04.txt,.txt,20266,7581bb7bbde52f12b7506a3ed888dc7c845758ec9982804803fb5b73130548cc
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-05.txt,.txt,4268,97b55fbe0cdd0916ad4a89521dba8a4314fe032c65d38b1e997e4f6f91f7869e
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-06.txt,.txt,5524,481a983917fd333fcb0c33358bd93788de497da7f781afff3f5b5591c3d7b2b0
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-07.txt,.txt,2477,48baebd8c3295afd18d0f447849f236405e344db1d34f739b67cb3dbb1c950c3
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-08.txt,.txt,187,4ff906df2de6ee60b2b7829d64da10daa0b6c04e7b1335590cef54cfe3c912fc
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-09.txt,.txt,3002,bdfa963c86350458e44eb1930eeabed3cc1046736fc2b32d8f4d949e1ef5e549
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-10.txt,.txt,1694,6b166b2ed048cc3d2ef3be6c58f61e95e192693e80e45ddc3619907617c8074c
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-11.txt,.txt,1081,80d0f81498f22f1843199090556064d6d5c2215ceda990fedc273876d079d6ff
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-12.txt,.txt,6232,c0a2e18a8f725de37017b3abb8115467378ea1bd2c813e9130461945b7a51f00
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-13.txt,.txt,1182,4ab5c517db7d3cb5c846c7250789089f588d343556094648b23b848751ea93bd
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-14.txt,.txt,2596,51c486bcb2ed76c18fd7bd33041cff5ee0397ab81e921482ed8666cd5d4d81df
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-15.txt,.txt,34,a6d883ff00ac60a7481dacd48d759f599460ffc801d81a3ecee35a5669020bf2
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-16.txt,.txt,53,0c648ba1d2ec97cf8abc93b8358e7c43fc10a2e5302b7d175c0bc59519647ff9
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-17.txt,.txt,358,e38608f0b49538c55109615cbd496962d04de592cf2e86ee710ab77242de5486
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-18.txt,.txt,72,c6dd5a8a31f1a5346a224769e1bb0d0dd4abd2401e8b47f23552b908ce7e1264
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-19.txt,.txt,46,5fb3cdaae8fa0b561eca9d4066a2bb5b89243b9fb8357be3dbece71a08a31076
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-20.txt,.txt,1042,2c92b7f570fd8dd13eccc3213873c82e0ba293f3e5b40bc0b247c15f7c33e31b
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-21.txt,.txt,20381,c0ee4a1c237c28b9f4d34ce52642c795b8a888a04c5b5206a7b79aa2c39403e8
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-22.txt,.txt,16959,7778db63d6edae613e8f83b261c79a4ec128dbb8f808f0ce48403a0542c89fd9
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-23.txt,.txt,7463,ad4077f9b16132bc8d6d8eb24e2b47e62eed7c09bbf9e1f9f4071d3519bd116e
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-24.txt,.txt,8249,3c14ab19d06a46bb71ac78524a0bdb18326b8c75ea0d6b9c6ddfe677644b8930
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-25.txt,.txt,45826,ee8b1f4733dc2c1e38445b2b03b48a4799cb2a12e1aa91bfef82ad39b5eb72ea
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-26.txt,.txt,10760,f92d28c486975cc212c1d1c688b648ec0f50b787711e576238425983779e1c41
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-27.txt,.txt,4542,1fe11b9aeddf2536deedd5d86334ef8df7b729895abd1e6b33ace0b9244fb7ab
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-28.txt,.txt,5911,d2f3170c5571baa2a989cbffe49ca6d659cc366c83ffc88792280cd10efe3fb7
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-29.txt,.txt,7741,ca0ba01420e0faeff9ac4dce2dee75170e09cac0c2640877a8eb98d40ffd9c18
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-30.txt,.txt,18192,2b9c4c21dc67956798b57b584a59c3ea3019be9405e06babe5e01caaaa104951
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-31.txt,.txt,6655,c18972c768b977af8fe433f1f678e3ed6cd249556616a672f527495c3dba3608
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-32.txt,.txt,15695,a706dc1e12b7334aabd9bba4990466d2d8d99cb5becc42cb13c261036ded78f7
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-33.txt,.txt,4712,e1e7e09230e8f4944c0b89f5702f8d1f99b3b3d3e5159334a6db57a26b5499ea
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-34.txt,.txt,7697,ab1d5e91f082d99a091483ac44a92f8b64dc1f103d93b5fdbb8e025c030ab80c
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-35.txt,.txt,5369,2d5e376655df9c56680c5071bc9c88f1f1caf4657b405e9c92445585e90974a5
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-36.txt,.txt,7771,bfd37ab03bc8846e101909693d39c3e3b57f19e96f1d2c19d2698b42cb78cf28
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-37.txt,.txt,17966,39e1bd06a2bcacef79cd4a59576af0482f8f551c69595d8c4051aeed010035c9
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-38.txt,.txt,3462,1f134a09d893f2b313bf019049f83cf7c3be8c7ad06db0d2b7a51635ca07f6e5
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-39.txt,.txt,3715,fc70ea8eb6d22b1f46ffcfbb5abe2d04a9b324019e90219f3e38b3b4bd0c2c34
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-40.txt,.txt,4876,86ce9579b6ae4a35ded9a96c91cf8fe98fc80dfb06576b526958b4155998d0aa
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-41.txt,.txt,4178,17831c21b22aef7041471c7e4846484042c8244e881cc1bc6f204f5d0ccb35f1
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-42.txt,.txt,11716,e4364797011b60bbb163815584d9ff6ec8dcd2ab1a26dbe3763ea20f8d5ef731
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-43.txt,.txt,7369,bb689c23e55d3a973247c0466486a57136a9bcaec355f879d29edceab52a86a9
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-44.txt,.txt,6904,5077a44984e44e26fdb2e239438c58592427c15cf3735a6684cc6af4e0574029
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/mercier-45.txt,.txt,138725,47f6d74873f2c13cfaef468471b3a0be2e0360aa9b440a31c08571a21d7bcfa8
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-00.txt,.txt,32,ea978f28157c04cc872827558236deedcb6e3f1e16049012a4cb3c1f53eb1692
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-01.txt,.txt,29,3fcdda4c0a4fe577e0a2729bfcd9d7509b1c7137a33a6671626c7b99906fffaf
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-02.txt,.txt,65,a760d13a078f879d86c473bfbd8cbec4d42e0e56d56ecad36028a17fef33e33c
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-03.txt,.txt,44,7fb6c0376e2ee6ab7b5ea74ce449d3f819cd931ff33f22e4533faf4cdee5a3c0
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-04.txt,.txt,62,e91a77b8dabec8ef6df5f103ac6d3d1f9a0e2b2ade02c75c3c09726ef3c9c55d
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-05.txt,.txt,8449,2ded399f05483b181899010f4d7c85d50c07762aad82cbfd62fcc6e0d22c310e
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-06.txt,.txt,4004,6a65f2cdd662be892f4b8ab2e8e3f7020be56749890e96a625952165dfdc2bbf
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-07.txt,.txt,4010,9e06e860133eb51bd4ff884d77b480124499a15be08a2b990b3f0c0da5d02944
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-08.txt,.txt,1169,3f4b9885b938a66a663d491945f758c05fdf27a445149fb335587d06ee3cb6a9
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-09.txt,.txt,947,fb6887815e23482ea36d603ae00e515d6a7ec8f2be537861c8d7cfd0929332e9
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-10.txt,.txt,1515,88d18f19349767f93ae56bdbde8576517abc13471ff45c29e70fcc4b70fa6996
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-11.txt,.txt,6068,a9dd01cd559c6435f888f15d613e9b72ec9a305039c093928547aaa11fd3911d
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-12.txt,.txt,10502,a4da150cf1360697031df3d94061b6674fe23718f51ab00eb1d289c8ce448921
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-13.txt,.txt,895,5de99f108ede782974e9ba521303f0373ecd3de2052f5d9d315108bbcaa434d2
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-14.txt,.txt,5868,280e6761219dcd5a0cdedc9c5540c1630bbf2544cb61f29b75bd2f0b53143735
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-15.txt,.txt,310,be35885e3689b02b8074990a3d8c5e16dff1e289a2bc689c192fafc306452ee2
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-16.txt,.txt,40,473965ca9427356d809be8760b5e0f300890363c37a7f50b59104ab33407ec2b
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-17.txt,.txt,41,51cc3bb3a5a1c9710efa427c336e1d53a3088ae3056669cb31c5165790d6b433
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-18.txt,.txt,49,c8ed82f6e539a860dd44cd113920ca3538aaa16ae6b2ee247e84d151365f1591
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-19.txt,.txt,75,cc3a903c91f26212a4c237738c16c5438351402df14ddeacd4493d0141896959
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-20.txt,.txt,2855,99b4f48ea97fbffd7f63e46b6420d3c07d8f84355a0124bbd01150d05ff4f1f7
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-21.txt,.txt,22310,0ea5afe27cd9ebabd2522b93a77b35eb1aa8ce79237e67b35ea90fcd00c3a960
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-22.txt,.txt,12289,5c1008e60c51822deb163ecc7dc53c61f1ba487e0f750e4089909f9faebe78b6
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-23.txt,.txt,15736,07130eb9a341ca355c94ecdf165331bd62d48fc89f4e1a54d45e34eb6c8356b2
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-24.txt,.txt,8606,54e745968cc821be1ae3d0b656a273d42a9b63072bc1223b2ea275c9493193e5
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-25.txt,.txt,61375,b551bdd40b9fb943aa3e5bc167de2cf0bca0b20b7ba5f8ce46a64a9f60416ae2
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-26.txt,.txt,22113,15820bb729c475c0887b2af255629c232249136e8ee1976e170d59e896de765c
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-27.txt,.txt,5993,a8ec0d86f1ffa425c8f4921c614728dc89fe78e51796212181a25ec8f0accbd5
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-28.txt,.txt,4937,fe6ed26479221562962d7d387cd3e36ed2cc2d986bc1f273137056c95c5ad4f0
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-29.txt,.txt,11085,9d37df1946b0e65588bf955e2d04616d42fae7266f11ea72740f1c8365741eb3
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-30.txt,.txt,10274,55cfebc86de705df6d701960c89ccf81a5325dac5f5962117eff09c59cdfabfc
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-31.txt,.txt,5152,f5e567b18f0f88c45e96821c2cd793fc6530c0712c2f38da7a66b07c7c6bb8b3
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-32.txt,.txt,5809,a462944b242342e404d2d5eb73b30231ba1992d7ff0a8c19cac16ba62f07f99d
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-33.txt,.txt,11011,c6da65bad7390b19d08ddba7f96af7936ce8133c848259a89ac4b43496b64afc
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-34.txt,.txt,20860,2978bed0d37cea97186d19738cc28979bcab1e7f875cee44a751b361be7da9d5
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-35.txt,.txt,3695,b198e1bd822703d0ce82b7637b67314e90562c03b487edfa04da17681d01653f
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-36.txt,.txt,10552,0d056f4ebe6cc191d1fa8733d9c9b7f322e38571968c2598c9f587be580a3058
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-37.txt,.txt,44872,30e0c07949b40db4cbfbe531f80d235f95610eb252b1c72ad22e7e32628e6da3
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-38.txt,.txt,5834,56afc2fbda600ef15a7b5abcbeb0047477c4b86715b0a2ecc060377021b568f2
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-39.txt,.txt,3227,1bbf69032321251b8a95952214936226ddb913a151afb10f3d9a397fcf614580
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-40.txt,.txt,4014,9fa4eecd972a660a3becee3e7ce202a1bb0310789639d36e020be02db60a5914
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-41.txt,.txt,5124,70529d0cf47ae2d5f7c1c5b6bb0d8e51973c366b9b598a7c0fbc4422ffdb3b86
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-42.txt,.txt,18388,774a57284074df387897b99b831fef23bd6a55df37836ea4c5b7cb2875064319
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-43.txt,.txt,14495,c89e375ab69f0f06bf325df14b61c789121f29f10353a60d486e425d2bc5d319
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-44.txt,.txt,12890,43f16f54ca62d717117ccec16b037a7afb728a8c9ad8fd8ef189bf946aaea864
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Modeling Corpus/vay2002-45.txt,.txt,56049,658718a91ac74e94243cf8f819d54b598a00ba463731068404ca06a880e2dd48
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa11-doc-topics.csv,.csv,13823,6ba38e5eec05df102229159590e68a5328991b26ffeb755832bed025541906c5
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa11-doc-topics_filenames.csv,.csv,15764,4cb6aadf6e138b4becaecfe09f67f586932f5f902d7b5df3a879f1c1b9948c0b
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa11-keys.csv,.csv,2222,7917efb061fa2be80a9460c5297d22a083e86fa79df53c618a5c4972a7937a80
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa11-topic-state.gz,.gz,750890,d579f5dfe48f4cc4d89da91afb2d035e44f63bb6b1b939449f6d942159d1fbe4
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa20_2-doc-topics.csv,.csv,24996,0ed62184604fbb6abd9b6ab4e763a6727adcdd2afedf7c04fdae10108aedfb1b
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa20_2-doc-topics_fn.csv,.csv,26937,a86a36f29c3dc4c1cd88217317b2418d98e38b04ca789fdf14eccb4d1ef16600
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa20_2-keys.csv,.csv,3588,cfc037a3941b54b9ce19dce9ef1a6845c81958b374557ae39f1350a98b1fbabd
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa20_2-topic-state.gz,.gz,753063,acf189dd5eed031ce6b3bb453fc5cb8813e04d920d0d58acc929a0ec9b47cf13
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa20_2-word-topic-counts.txt,.txt,378702,94c5ac6cf027d414897fb6e7e2b7053b6cf38c27051cb4591f64b6996281fdc2
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa4-doc-topics.csv,.csv,5122,085144c7671b5fcc757f04e23b61fc4ec58b4cf456cfe34dc436580e5c4cec41
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa4-keys.csv,.csv,665,0417096a2fd7647ddc42ebd06ef9f622562085bb8391a87900e9bd716c4a663d
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa4-topic-state.gz,.gz,738047,32410b0019cee8440da51abcc3886026ef41b87c4556956b888feca9ee2ab141
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa4-word-topic-counts.txt,.txt,351211,32267b3a87f873cd373b8a53788b65cf7905795a30637412889e3c134edf498a
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa7-doc-topics.csv,.csv,8948,9b70db76472eb27ac3bfc6f7502cd9dad991d940779ceeea71d597b7304d1d75
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa7-keys.csv,.csv,1198,23babda7d3641b4aef1f7f18164f01c2f914b2c55eeb1a6f908a705b120b84b9
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa7-topic-state.gz,.gz,747045,a7e1481bfde16423b0481bbaadafc46056851224d41a253c52beba8d4277349d
+wrhax-osfstorage-archive,Topic-Model-Materials/Topic Models - Output Files/oa7-word-topic-counts.txt,.txt,358807,4c2fb1554ad7d437eeb99f3f30edceb1f0ca3b8ed7d3946d364810e39d429bbb

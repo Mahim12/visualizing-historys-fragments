@@ -1,0 +1,7 @@
+file,documents,topic_columns,min_row_sum,max_row_sum,nonfinite_values,has_filename_column
+oa11-doc-topics.csv,138,11,0.999997,1.000002,0,False
+oa11-doc-topics_filenames.csv,138,11,0.999997,1.000002,0,True
+oa20_2-doc-topics.csv,138,20,0.9999959999999998,1.000002,0,False
+oa20_2-doc-topics_fn.csv,138,20,0.9999959999999998,1.000002,0,True
+oa4-doc-topics.csv,138,4,0.9999989999999999,1.0000010000000001,0,False
+oa7-doc-topics.csv,138,7,0.999998,1.000002,0,False
